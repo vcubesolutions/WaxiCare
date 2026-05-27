@@ -15,7 +15,7 @@ export async function signUp({ email, password, fullName }) {
     password,
     options: {
       data: { full_name: fullName },
-      emailRedirectTo: `${window.location.origin}/dashboard`,
+      emailRedirectTo: `${window.location.origin}/email-confirmed?from=signup`,
     },
   })
   return { data, error }
